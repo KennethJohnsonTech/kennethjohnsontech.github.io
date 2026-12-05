@@ -63,51 +63,254 @@
       ]
     }
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
+    <script src="desktop.js" defer></script>
   </head>
-  <body>
-    <div class="site-shell home-shell">
-      <nav class="side-nav" aria-label="Primary navigation">
-        <a href="/" aria-current="page">HOME</a>
-        <a href="work.html">WORK</a>
-        <a href="writing.html">WRITING</a>
-        <a href="https://kenjohnsonproductmanager.lovable.app/" title="Look around my office: an interactive portfolio">OFFICE ↗</a>
+  <body class="desk-body">
+    <div class="desktop" id="desktop">
+
+      <!-- Desktop icons. Each is a real link, so the site still works without JavaScript. -->
+      <nav class="desk-icons" aria-label="Desktop">
+        <a class="desk-icon" href="work.html" data-open="work" style="--x: 4%; --y: 7%">
+          <span class="px-icon" data-icon="folder" aria-hidden="true"></span>
+          <span class="desk-label">work</span>
+        </a>
+        <a class="desk-icon" href="writing.html" data-open="writing" style="--x: 4%; --y: 26%">
+          <span class="px-icon" data-icon="folder" aria-hidden="true"></span>
+          <span class="desk-label">writing</span>
+        </a>
+        <a class="desk-icon" href="#about" data-open="about" style="--x: 11%; --y: 46%">
+          <span class="px-icon" data-icon="doc" aria-hidden="true"></span>
+          <span class="desk-label">about.txt</span>
+        </a>
+        <a class="desk-icon" href="#bin" data-open="bin" style="--x: 15%; --y: 72%">
+          <span class="px-icon" data-icon="bin" aria-hidden="true"></span>
+          <span class="desk-label">Recycle Bin</span>
+        </a>
+        <a class="desk-icon" href="https://www.linkedin.com/in/kennethdjohnson/" data-href="https://www.linkedin.com/in/kennethdjohnson/" style="--x: 85%; --y: 8%">
+          <span class="px-icon" data-icon="mail" aria-hidden="true"></span>
+          <span class="desk-label">say-hi.url</span>
+        </a>
+        <a class="desk-icon" href="https://kenjohnsonproductmanager.lovable.app/" data-href="https://kenjohnsonproductmanager.lovable.app/" title="Look around my office: an interactive portfolio" style="--x: 88%; --y: 32%">
+          <span class="px-icon" data-icon="house" aria-hidden="true"></span>
+          <span class="desk-label">office.lnk</span>
+        </a>
+        <a class="desk-icon" href="#terminal" data-open="terminal" style="--x: 77%; --y: 62%">
+          <span class="px-icon" data-icon="terminal" aria-hidden="true"></span>
+          <span class="desk-label">terminal.exe</span>
+        </a>
       </nav>
 
-      <nav class="social-nav" aria-label="Social links">
-        <a href="https://x.com/Kenbuildsthings" aria-label="X profile">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 11.5 16h4.5L8.5 4H4Z"></path><path d="M4 20 20 4"></path></svg>
-        </a>
-        <a href="https://github.com/KennethJohnsonTech" aria-label="GitHub profile">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-5-3m10 6v-3.9c0-1.1.1-1.6-.5-2.2 2.8-.3 5.7-1.4 5.7-6.1 0-1.4-.5-2.5-1.3-3.4.1-.3.6-1.7-.1-3.4 0 0-1.1-.3-3.6 1.3a12.3 12.3 0 0 0-6.4 0C5.3 1.7 4.2 2 4.2 2c-.7 1.7-.2 3.1-.1 3.4A4.8 4.8 0 0 0 2.8 8.8c0 4.7 2.9 5.8 5.7 6.1-.6.5-.6 1.2-.5 2.2V22"></path></svg>
-        </a>
-        <a href="https://itskenjohnson.substack.com/" aria-label="Substack newsletter">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14"></path><path d="M5 7h14"></path><path d="M5 11h14v10l-7-4-7 4Z"></path></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/kennethdjohnson/" aria-label="LinkedIn profile">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"></path><path d="M2 9h4v12H2z"></path><path d="M4 4a2 2 0 1 0 0 .1"></path></svg>
-        </a>
-      </nav>
-
-      <main class="home-main">
-        <div class="avatar-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      <!-- hello.exe -->
+      <section class="win is-open" id="hello" data-win="hello" data-title="hello.exe" data-icon="face" aria-labelledby="hello-heading">
+        <header class="win-bar">
+          <span class="px-icon px-icon-sm" data-icon="face" aria-hidden="true"></span>
+          <span class="win-title">hello.exe</span>
+          <span class="win-controls"></span>
+        </header>
+        <div class="win-body hello-body">
+          <div class="hello-head">
+            <div class="avatar" aria-hidden="true"><span>KJ</span></div>
+            <div>
+              <h1 id="hello-heading">Hi, I'm Ken.</h1>
+              <p class="hello-sub">Senior PM who makes product bets that pay off</p>
+            </div>
+          </div>
+          <p class="hello-copy">I work like a one-person product studio: acquisitions, 0→1 launches, and production software I build solo with AI coding agents. I help founders decide where to put their time and money.</p>
+          <p class="status-field"><span class="status-dot" aria-hidden="true"></span>Open to PM roles + select fractional work</p>
+          <div class="btn-row">
+            <a class="btn" href="https://www.linkedin.com/in/kennethdjohnson/">Say hi on LinkedIn</a>
+            <a class="btn" href="work.html" data-open="work">See work</a>
+            <a class="btn" href="writing.html" data-open="writing">Read writing</a>
+          </div>
+          <p class="hint">Double-click the icons to look around. Drag them too.</p>
         </div>
+      </section>
 
-        <h1 class="home-title">
-          <span>Hi, I'm Ken. I make</span>
-          <span><mark>product bets</mark> that <mark>pay off</mark>.</span>
-        </h1>
+      <!-- work explorer -->
+      <section class="win win-wide" id="work" data-win="work" data-title="C:\ken\work" data-icon="folder" aria-label="Selected work" hidden>
+        <header class="win-bar">
+          <span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>
+          <span class="win-title">C:\ken\work</span>
+          <span class="win-controls"></span>
+        </header>
+        <div class="win-body">
+          <p class="address"><span>Address</span><span class="address-path" data-address>C:\ken\work\maillead</span></p>
+          <div class="explorer">
+            <ul class="file-list" role="list">
+              <li><a href="work/maillead.html" data-project="maillead" aria-current="true"><span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>MailLead<small>01</small></a></li>
+              <li><a href="work/lazyleadz.html" data-project="lazyleadz"><span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>LazyLeadz<small>02</small></a></li>
+              <li><a href="work/leadquest.html" data-project="leadquest"><span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>LeadQuest<small>03</small></a></li>
+              <li><a href="work/slack-reimagined.html" data-project="slack"><span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>Slack Reimagined<small>04</small></a></li>
+            </ul>
 
-        <div class="home-copy">
-          <p>I'm Ken Johnson, a senior PM and product builder who operates like a one-person product studio. I've built, grown, and helped acquire GTM products, and I help founders decide where to invest their time and money.</p>
-          <p>I've been building LeadQuest entirely solo with AI coding agents. Before that — 0→1 launches, M&amp;A sourcing, and leading engineering teams.</p>
-          <p>I work with startups and founders on product management, product strategy, and solving problems with software or AI. I'm open to product management roles and select fractional and advisory work.</p>
+            <article class="project" data-pane="maillead">
+              <div class="project-art art-maillead" aria-hidden="true"><span class="px-icon px-icon-xl" data-icon="mail"></span></div>
+              <h2>Buying the missing step in the funnel. <small>MailLead</small></h2>
+              <p class="tags">Acquisition · Cold email · Build vs. buy</p>
+              <p>A cold-email acquisition I evaluated for distribution and technical fit. Approximately $650K in 12-month revenue, according to my historical work records.</p>
+              <p class="stat">★ ~$650K revenue in 12 months</p>
+              <div class="btn-row">
+                <a class="btn" href="work/maillead.html">Case study</a>
+                <a class="btn" href="https://mailead.io/">Live site ↗</a>
+              </div>
+            </article>
+
+            <article class="project" data-pane="lazyleadz" hidden>
+              <div class="project-art"><img src="images/work/lazyleadz-search-2026-09-20.png" alt="LazyLeadz search interface" loading="lazy" width="1440" height="1000"></div>
+              <h2>From one Figma file to a lead-data product. <small>LazyLeadz</small></h2>
+              <p class="tags">Hiring · Data deal · 0→1</p>
+              <p>I hired the engineer, sourced the data, expanded the design, and owned delivery. Approximately $250K over 12 months, according to my work records.</p>
+              <p class="stat">★ 140M records · shipped in 2–3 months</p>
+              <div class="btn-row">
+                <a class="btn" href="work/lazyleadz.html">Case study</a>
+                <a class="btn" href="https://lazyleadz.com/">Live site ↗</a>
+              </div>
+            </article>
+
+            <article class="project" data-pane="leadquest" hidden>
+              <div class="project-art art-leadquest" aria-hidden="true"><span class="px-icon px-icon-xl" data-icon="terminal"></span></div>
+              <h2>Product management, through to production. <small>LeadQuest</small></h2>
+              <p class="tags">Solo build · Claude Code · Codex</p>
+              <p>I designed and built a living GTM product with Claude Code and Codex, owning implementation and validation without a separate engineer.</p>
+              <p class="stat">★ Solo build with AI agents</p>
+              <div class="btn-row">
+                <a class="btn" href="work/leadquest.html">Case study</a>
+                <a class="btn" href="https://leadquest.ai/">Live site ↗</a>
+              </div>
+            </article>
+
+            <article class="project" data-pane="slack" hidden>
+              <div class="project-art"><img src="images/work/slack-reimagined-poster.jpg" alt="Slack Reimagined video poster" loading="lazy"></div>
+              <h2>Slack Reimagined <small>Interview concept</small></h2>
+              <p class="tags">AI-native strategy · Video · Deck</p>
+              <p>An AI-native Slack concept for my Late Checkout Agency interview. Twin, Producer, and Reins turn shared context into action, with a video walkthrough and interactive deck.</p>
+              <p class="stat">★ Video walkthrough + interactive deck</p>
+              <div class="btn-row">
+                <a class="btn" href="work/slack-reimagined.html">Case study</a>
+              </div>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <a class="cta-link home-contact" href="https://www.linkedin.com/in/kennethdjohnson/">Contact Ken on LinkedIn ↗</a>
-        <img class="signature" src="signature.png" alt="Kenneth Johnson signature">
-      </main>
+      <!-- writing explorer -->
+      <section class="win" id="writing" data-win="writing" data-title="C:\ken\writing" data-icon="folder" aria-label="Writing" hidden>
+        <header class="win-bar">
+          <span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>
+          <span class="win-title">C:\ken\writing</span>
+          <span class="win-controls"></span>
+        </header>
+        <div class="win-body">
+          <p class="address"><span>Address</span><span class="address-path">C:\ken\writing</span></p>
+          <div class="details">
+            <div class="details-head" aria-hidden="true"><span>Name</span><span>Where</span></div>
+            <ul role="list">
+              <li><a href="https://itskenjohnson.substack.com/p/q3-2026-observations-a-senior-product"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>Q3 2026 observations: a senior product manager's notebook</span><small>Substack ↗</small></a></li>
+              <li><a href="https://itskenjohnson.substack.com/p/what-giving-away-50000-apps-taught"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>What giving away 50,000 apps taught me about building in the AI era</span><small>Substack ↗</small></a></li>
+              <li><a href="writing/how-to-almost-fully-automate-a-b2b-newsletter.html"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>How to (almost) fully automate a B2B newsletter</span><small>Essay</small></a></li>
+              <li><a href="https://itskenjohnson.substack.com/p/what-youre-really-hiring-your-first"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>What you're really hiring your first PM to do</span><small>Substack ↗</small></a></li>
+              <li><a href="https://itskenjohnson.substack.com/p/its-all-just-life"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>It's all just life</span><small>Substack ↗</small></a></li>
+              <li><a href="writing/i-bought-a-micro-saas.html"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>I bought a micro-SaaS instead of building it. I'd do it again.</span><small>Essay</small></a></li>
+            </ul>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://itskenjohnson.substack.com/">Subscribe on Substack ↗</a>
+            <a class="btn" href="writing.html">All writing</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- about.txt -->
+      <section class="win" id="about" data-win="about" data-title="about.txt - Notepad" data-icon="doc" aria-label="About Ken" hidden>
+        <header class="win-bar">
+          <span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span>
+          <span class="win-title">about.txt - Notepad</span>
+          <span class="win-controls"></span>
+        </header>
+        <div class="win-body">
+          <div class="notepad">
+            <p>I'm Ken Johnson, a senior PM and product builder who operates like a one-person product studio. I've built, grown, and helped acquire GTM products, and I help founders decide where to invest their time and money.</p>
+            <p>I've been building LeadQuest entirely solo with AI coding agents. Before that: 0→1 launches, M&amp;A sourcing, and leading engineering teams.</p>
+            <p>I work with startups and founders on product management, product strategy, and solving problems with software or AI. I'm open to product management roles and select fractional and advisory work.</p>
+            <img class="signature" src="signature.png" alt="Kenneth Johnson signature" width="665" height="223">
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://www.linkedin.com/in/kennethdjohnson/">Contact Ken on LinkedIn ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- terminal.exe -->
+      <section class="win win-terminal" id="terminal" data-win="terminal" data-title="terminal.exe" data-icon="terminal" aria-label="Terminal" hidden>
+        <header class="win-bar">
+          <span class="px-icon px-icon-sm" data-icon="terminal" aria-hidden="true"></span>
+          <span class="win-title">terminal.exe</span>
+          <span class="win-controls"></span>
+        </header>
+        <div class="term" data-term>
+          <div class="term-out" data-term-out aria-live="polite">
+            <p class="term-dim">ken-os 1.0 (tty1)</p>
+            <p>Type <code>help</code> to see what I can do.</p>
+          </div>
+          <form class="term-line" data-term-form autocomplete="off">
+            <label for="term-input"><span class="term-prompt">ken@ken-os:~$</span></label>
+            <input id="term-input" name="cmd" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command">
+          </form>
+        </div>
+      </section>
+
+      <!-- Recycle Bin -->
+      <section class="win" id="bin" data-win="bin" data-title="Recycle Bin" data-icon="bin" aria-label="Recycle Bin" hidden>
+        <header class="win-bar">
+          <span class="px-icon px-icon-sm" data-icon="bin" aria-hidden="true"></span>
+          <span class="win-title">Recycle Bin</span>
+          <span class="win-controls"></span>
+        </header>
+        <div class="win-body">
+          <div class="details">
+            <div class="details-head" aria-hidden="true"><span>Name</span><span>Deleted because</span></div>
+            <ul role="list">
+              <li><span class="row"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>build-it-all-from-scratch.plan</span><small>Buying was cheaper</small></span></li>
+              <li><span class="row"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>roadmap-v1-no-customers.xls</span><small>Nobody asked</small></span></li>
+              <li><span class="row"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span><span>feature-we-could-build.fig</span><small>Not the bet</small></span></li>
+            </ul>
+          </div>
+          <p class="hint">3 items. Saying no is part of the job.</p>
+        </div>
+      </section>
     </div>
+
+    <!-- Taskbar -->
+    <footer class="taskbar">
+      <button class="task-start" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="start-menu" data-start>
+        <span class="avatar avatar-sm" aria-hidden="true"><span>KJ</span></span>ken
+      </button>
+      <div class="task-list" data-tasks></div>
+      <div class="task-tray">
+        <a href="https://x.com/Kenbuildsthings" aria-label="X profile" class="tray-link">X</a>
+        <a href="https://github.com/KennethJohnsonTech" aria-label="GitHub profile" class="tray-link">GH</a>
+        <span class="tray-dot" aria-hidden="true"></span>
+        <time data-clock>--:--</time>
+      </div>
+
+      <div class="start-menu" id="start-menu" role="menu" hidden>
+        <div class="start-rail" aria-hidden="true">ken-os</div>
+        <div class="start-items">
+          <a role="menuitem" href="#about" data-open="about"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span>About Ken</a>
+          <a role="menuitem" href="work.html" data-open="work"><span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>Work</a>
+          <a role="menuitem" href="writing.html" data-open="writing"><span class="px-icon px-icon-sm" data-icon="folder" aria-hidden="true"></span>Writing</a>
+          <a role="menuitem" href="#terminal" data-open="terminal"><span class="px-icon px-icon-sm" data-icon="terminal" aria-hidden="true"></span>Terminal</a>
+          <hr>
+          <a role="menuitem" href="https://www.linkedin.com/in/kennethdjohnson/"><span class="px-icon px-icon-sm" data-icon="mail" aria-hidden="true"></span>LinkedIn ↗</a>
+          <a role="menuitem" href="https://itskenjohnson.substack.com/"><span class="px-icon px-icon-sm" data-icon="doc" aria-hidden="true"></span>Substack ↗</a>
+          <a role="menuitem" href="https://github.com/KennethJohnsonTech"><span class="px-icon px-icon-sm" data-icon="terminal" aria-hidden="true"></span>GitHub ↗</a>
+          <a role="menuitem" href="https://x.com/Kenbuildsthings"><span class="px-icon px-icon-sm" data-icon="face" aria-hidden="true"></span>X ↗</a>
+          <a role="menuitem" href="https://kenjohnsonproductmanager.lovable.app/"><span class="px-icon px-icon-sm" data-icon="house" aria-hidden="true"></span>My office ↗</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

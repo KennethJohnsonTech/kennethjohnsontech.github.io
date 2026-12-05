@@ -67,6 +67,12 @@ a {
   display: none !important;
 }
 
+/* Without JavaScript, a desktop link to #about or #bin still opens that window. */
+html:not(.js) .desktop .win:not(.win-terminal):target {
+  display: flex !important;
+  z-index: 50;
+}
+
 /* ---------- pixel icons ---------- */
 .px-icon {
   display: inline-block;

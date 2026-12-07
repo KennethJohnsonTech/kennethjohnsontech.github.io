@@ -2,6 +2,9 @@
 
 > Ken Johnson, also known as Kenneth Johnson, is a senior product manager and product builder working with startups and founders on product strategy and solving problems with software or AI. He bought a micro-SaaS (MailLead) for $10K up front that brought in $45K in its first week and about $650K over 12 months, launched a lead-data product (LazyLeadz) that did about $250K in 12 months, and built a production SaaS (LeadQuest) solo with AI coding agents.
 
+Full text of every page in one file: https://kennethjohnsontech.github.io/llms-full.txt
+Every page also has a Markdown copy at the same path with .md in place of .html (for example https://kennethjohnsontech.github.io/work/maillead.md).
+
 This portfolio contains a biography, contact information, and first-person case studies. Historical financial figures in the case studies are approximate work-record accounts, not independently audited results. Revenue figures are 12-month totals, not sale prices or profit. Product links and dated activity snapshots have separate meanings described on each page.
 
 ## Headline results

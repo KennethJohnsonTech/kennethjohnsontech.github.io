@@ -1,0 +1,526 @@
+# Ken Johnson Portfolio: full text
+
+> Ken Johnson, also known as Kenneth Johnson, is a senior product manager and product builder working with startups and founders on product strategy and solving problems with software or AI. He bought a micro-SaaS (MailLead) for $10K up front that brought in $45K in its first week and about $650K over 12 months, launched a lead-data product (LazyLeadz) that did about $250K in 12 months, and built a production SaaS (LeadQuest) solo with AI coding agents.
+
+This file holds the full text of every page on https://kennethjohnsontech.github.io/ in one place: the homepage biography, all four case studies, and the essays hosted on the site, followed by the Slack Reimagined video transcript. The shorter index is https://kennethjohnsontech.github.io/llms.txt. Each page also has a Markdown copy at the same path with .md in place of .html.
+
+Historical financial figures are approximate work-record accounts, not independently audited results. Revenue figures are 12-month totals, not sale prices or profit.
+
+Contact: LinkedIn is the best way to reach Ken: https://www.linkedin.com/in/kennethdjohnson/
+
+---
+
+<!-- Source: https://kennethjohnsontech.github.io/ -->
+
+# Hi, I'm Ken.
+
+Senior PM who makes product bets that pay off
+
+I work like a one-person product studio: acquisitions, 0→1 launches, and production software I build solo with AI coding agents. I help founders decide where to put their time and money.
+
+- [MailLead](https://kennethjohnsontech.github.io/work/maillead.html): bought a stalled cold-email product for $10K up front; about $650K in revenue over the next 12 months.
+- [LazyLeadz](https://kennethjohnsontech.github.io/work/lazyleadz.html): one Figma screen to a 140M-record lead-data product in 2–3 months; about $250K in 12 months.
+- [LeadQuest](https://kennethjohnsontech.github.io/work/leadquest.html): a production SaaS I took from spec to production solo with Claude Code and Codex.
+
+Open to PM roles + select fractional work
+
+[Say hi on LinkedIn](https://www.linkedin.com/in/kennethdjohnson/) [See work](https://kennethjohnsontech.github.io/work.html) [Read writing](https://kennethjohnsontech.github.io/writing.html)
+
+- [MailLead (01)](https://kennethjohnsontech.github.io/work/maillead.html)
+- [LazyLeadz (02)](https://kennethjohnsontech.github.io/work/lazyleadz.html)
+- [LeadQuest (03)](https://kennethjohnsontech.github.io/work/leadquest.html)
+- [Slack Reimagined (04)](https://kennethjohnsontech.github.io/work/slack-reimagined.html)
+
+## Buying the missing step in the funnel. (MailLead)
+
+Acquisition · Cold email · Build vs. buy
+
+A cold-email acquisition I evaluated for distribution and technical fit. Approximately $650K in 12-month revenue, according to my historical work records.
+
+★ ~$650K revenue in 12 months
+
+[Case study](https://kennethjohnsontech.github.io/work/maillead.html) [Live site ↗](https://mailead.io/)
+
+![LazyLeadz search interface](https://kennethjohnsontech.github.io/images/work/lazyleadz-search-2026-09-20.png)
+
+## From one Figma file to a lead-data product. (LazyLeadz)
+
+Hiring · Data deal · 0→1
+
+I hired the engineer, sourced the data, expanded the design, and owned delivery. Approximately $250K over 12 months, according to my work records.
+
+★ 140M records · shipped in 2–3 months
+
+[Case study](https://kennethjohnsontech.github.io/work/lazyleadz.html) [Live site ↗](https://lazyleadz.com/)
+
+## Product management, through to production. (LeadQuest)
+
+Solo build · Claude Code · Codex
+
+I designed and built a living GTM product with Claude Code and Codex, owning implementation and validation without a separate engineer.
+
+★ Solo build with AI agents
+
+[Case study](https://kennethjohnsontech.github.io/work/leadquest.html) [Live site ↗](https://leadquest.ai/)
+
+![Slack Reimagined video poster](https://kennethjohnsontech.github.io/images/work/slack-reimagined-poster.jpg)
+
+## Slack Reimagined (Interview concept)
+
+AI-native strategy · Video · Deck
+
+An AI-native Slack concept for my Late Checkout Agency interview. Twin, Producer, and Reins turn shared context into action, with a video walkthrough and interactive deck.
+
+★ Video walkthrough + interactive deck
+
+[Case study](https://kennethjohnsontech.github.io/work/slack-reimagined.html)
+
+- [Q3 2026 observations: a senior product manager's notebook (Substack ↗)](https://itskenjohnson.substack.com/p/q3-2026-observations-a-senior-product)
+- [What giving away 50,000 apps taught me about building in the AI era (Substack ↗)](https://itskenjohnson.substack.com/p/what-giving-away-50000-apps-taught)
+- [How to (almost) fully automate a B2B newsletter (Essay)](https://kennethjohnsontech.github.io/writing/how-to-almost-fully-automate-a-b2b-newsletter.html)
+- [What you're really hiring your first PM to do (Substack ↗)](https://itskenjohnson.substack.com/p/what-youre-really-hiring-your-first)
+- [It's all just life (Substack ↗)](https://itskenjohnson.substack.com/p/its-all-just-life)
+- [I bought a micro-SaaS instead of building it. I'd do it again. (Essay)](https://kennethjohnsontech.github.io/writing/i-bought-a-micro-saas.html)
+
+[Subscribe on Substack ↗](https://itskenjohnson.substack.com/) [All writing](https://kennethjohnsontech.github.io/writing.html)
+
+I'm Ken Johnson, a senior PM and product builder who operates like a one-person product studio. I've built, grown, and helped acquire GTM products, and I help founders decide where to invest their time and money.
+
+I've been building LeadQuest entirely solo with AI coding agents. Before that: 0→1 launches, M&A sourcing, and leading engineering teams.
+
+I work with startups and founders on product management, product strategy, and solving problems with software or AI. I'm open to product management roles and select fractional and advisory work.
+
+[Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)
+
+---
+
+<!-- Source: https://kennethjohnsontech.github.io/work/maillead.html -->
+
+01 · MAILLEAD · ~$650K REVENUE · 12 MONTHS
+
+# Buying the missing step in the funnel.
+
+I led the strategic and technical evaluation of a cold-email acquisition, then helped turn it into the outbound layer of our product portfolio.
+
+By Ken Johnson
+
+## Bet
+
+Our portfolio needed a way for customers to send outreach. Mailead was a small cold-email product whose founders had struggled with customer acquisition. I evaluated whether our distribution and engineering capabilities made it a better fit for us than its existing results suggested.
+
+The decision was about fit: an engaged community and marketing partners could help with distribution, while our Bubble engineering experience matched the product's stack. Buying it would still require work on scale, email costs, and the customer experience.
+
+## What I Did
+
+I interviewed the founders, examined the build, identified scaling risks, and developed the integration roadmap. After the acquisition, I worked with the original founder-engineers to prioritize activation failures, support issues, email warmup, and infrastructure.
+
+They initially favored new features. I brought customer failures, support requests, launch dates, and risk into shared prioritization sessions. We agreed to fix the foundation, launch to our own community, learn from those customers, and then expand through marketing partners.
+
+## Outcome
+
+My historical work records put the purchase at approximately $58K and revenue over the following 12 months at approximately $650K. The revenue figure is not a sale price or a profit calculation.
+
+The original founders began accepting the shared roadmap and proposing features aligned with the strategy. The lesson I took from the experience was that a sound product decision also needs trust: show the evidence, explain the risks, and involve the people who will build it.
+
+## Product and Evidence
+
+[Visit Mailead](https://mailead.io/) for the product. This account draws on my acquisition notes and stakeholder interview story. Financial figures are approximate historical figures from those records; the underlying financial statements are not published here.
+
+[Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)
+
+---
+
+<!-- Source: https://kennethjohnsontech.github.io/work/lazyleadz.html -->
+
+02 · LAZYLEADZ · 140M RECORDS · 2–3 MONTHS
+
+# From one Figma file to a lead-data product.
+
+I hired the engineer, sourced the data, expanded the design, and owned delivery of a searchable, exportable lead database.
+
+By Ken Johnson
+
+![LazyLeadz's public search interface, with Search, Local Search, and Chrome Extension modes.](https://kennethjohnsontech.github.io/images/work/lazyleadz-search-2026-09-20.png)
+
+*LazyLeadz's public search interface, captured September 20, 2026. This shows the current entry screen, not the original launch design.*
+
+## Bet
+
+The starting point was a single Figma file for a search interface. The product needed much more than that screen: an engineer, licensed data, the rest of the user experience, API providers, and a delivery plan.
+
+We wanted to make a large lead database searchable and exportable with usage-based pricing. The 140 million figure describes the intended database coverage, not paying customers or the number of leads users exported.
+
+## What I Did
+
+I wrote the engineering role, sourced and interviewed candidates, and hired a senior Bubble engineer. I assessed design judgment, relevant product experience, timezone fit, and budget alongside the ability to implement the product.
+
+I researched data brokers and worked through data quality, licensing, and compliance questions with the vendor. I expanded the original Figma design into the remaining product surfaces, selected API providers, owned the roadmap, and ran delivery standups.
+
+## Outcome
+
+My work records describe a launch in two to three months and approximately $250K in revenue over 12 months. Those are historical project figures, not a claim that the product earned $250K in its first three months.
+
+A separate Bubble data snapshot taken on June 25, 2026 contains 16,407 search records and 1,586 export records totaling 2,431,644 exported rows. These are recorded activity counts, not unique leads or paying-customer counts.
+
+## Product and Evidence
+
+[Visit LazyLeadz](https://lazyleadz.com/) for the product. The delivery and revenue account comes from my work notes. Activity counts were checked against the June 25, 2026 data snapshot; that snapshot does not verify revenue.
+
+[Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)
+
+---
+
+<!-- Source: https://kennethjohnsontech.github.io/work/leadquest.html -->
+
+03 · LEADQUEST · SOLO BUILD · AI AGENTS
+
+# Product management, through to production.
+
+I designed and built LeadQuest with Claude Code and Codex, taking responsibility for the product, implementation, and validation without a separate engineer.
+
+By Ken Johnson
+
+## Bet
+
+LeadQuest grew out of the limitations of a usage-based lead product. I investigated retention and the need for continuing value beyond a one-time lead purchase. Jeremy owned the pivot decision and the living-document concept; I owned the retention diagnosis, interface design, and build.
+
+The workflow I built starts with a company URL and develops a living go-to-market document: company context, ideal customer profile, competitors, outreach ideas, action items, and leads.
+
+## What I Did
+
+Starting in December 2025, I used Claude Code and Codex to implement the product. I wrote specifications, mapped the architecture, chose hosting, set up the servers, designed the interface, and documented engineering rules. AI agents accelerated implementation; they did not remove my responsibility for reviewing behavior and checking results.
+
+One concrete lesson came from a May 2026 search incident. A change improved a narrow query but regressed production latency. We rolled it back. The retrospective called for a consistent search contract, representative query evaluations, and latency budgets rather than another isolated keyword patch.
+
+## Outcome
+
+The result is a live product built without a separate engineering hire. My responsibility spans the user problem, interface, implementation, and operation of the software.
+
+The search incident also made the limit clear: a better answer on one example is not enough. Quality and performance have to hold across the real workflow. That is part of product ownership when building with AI agents.
+
+## Product and Evidence
+
+[Visit LeadQuest](https://leadquest.ai/) for the current product. This account draws on my build notes and the May 25, 2026 search-incident retrospective. The build and incident details describe that period; the product has continued to evolve.
+
+[Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)
+
+---
+
+<!-- Source: https://kennethjohnsontech.github.io/work/slack-reimagined.html -->
+
+04 · SLACK REIMAGINED · PRODUCT STRATEGY CONCEPT
+
+# Slack Reimagined
+
+What if Slack could take a conversation, figure out what needs to happen next, and get it started?
+
+By Ken Johnson · Late Checkout Agency interview case study
+
+## Video walkthrough
+
+6:06
+
+Video: Slack Reimagined video walkthrough by Ken Johnson
+
+[Watch the Slack Reimagined video](https://kennethjohnsontech.github.io/media/slack-reimagined.mp4) [Open video ↗](https://kennethjohnsontech.github.io/media/slack-reimagined.mp4) [Read transcript ↗](https://kennethjohnsontech.github.io/media/slack-reimagined-transcript.txt)
+
+## The Problem
+
+Slack promised to replace email, but channels, pings, and follow-ups can become another layer of work. For my Late Checkout Agency interview assignment, I explored a different direction: make most conversations unnecessary by giving AI the context and permissions to act.
+
+## The Concept
+
+**Twin**represents a teammate through shared context and remembers to follow up.**Producer**turns a conversation into work: bringing in context, asking an agent for help, and turning a decision into action.**Reins** lets the person decide what AI can do on its own and what needs approval.
+
+The walkthrough follows Janice, an illustrative product lead, through a decision that needs her judgment. The concept moves from surfacing that decision to acting on it and following up, while keeping control with the person.
+
+## What I Made
+
+I developed the product-strategy narrative, interface concepts, animated demonstrations, and presentation. The 14-slide deck and video connect the proposed experience to changing work habits, agents acting as teammates, retrieval, tool use, and agent-to-agent communication.
+
+## Scope and Evidence
+
+This is an interview concept, not a commissioned Slack project or a shipped Slack feature. The people, workflow, and weekly savings illustrate the proposal; they are not measured customer results. The accompanying deck and video document the design argument and proposed experience, not a validated business outcome.
+
+## Interactive deck
+
+14 slides
+
+[Slack Reimagined: 14-slide interactive presentation by Ken Johnson](https://kenneth-johnson-slack-reimagined.kennethjohnson.chatgpt.site/#1)
+
+[Open full-screen deck ↗](https://kenneth-johnson-slack-reimagined.kennethjohnson.chatgpt.site/#1)
+
+[Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)
+
+### Video transcript
+
+Source: https://kennethjohnsontech.github.io/media/slack-reimagined-transcript.txt
+
+```text
+Slack Reimagined - video transcript
+Ken Johnson | LCA interview product-strategy concept
+
+Transcribed from the final 6:06 video. Scenarios and savings are illustrative, not measured results.
+
+We will make most conversations unnecessary. Slack's mission is to make work life
+simpler, more pleasant, and more productive. Our original promise was to kill email, but
+we ended up creating a different type of problem. Endless channel noise, ping culture,
+and constant back and forth threads that talk about work instead of doing it. Slack was
+built on three assumptions about the person using it, but a lot has changed. The first
+assumption was that people are doing the work.
+
+Today, handing off work to AI is normal. Agents can finish a task on their own inside
+the tools your team already use. The second assumption was your team is online when you
+are. Now work happens when you're offline. Agents run 24/7. Team mates are globally
+distributed and keep different hours. And what's waiting for you when you come back is a
+pile of messages and channel notifications that you need to sort, sift, and orientate
+yourself around before you can decide if your response is needed. The third assumption
+was that you belong to one team with one job.
+
+Now people are working beyond their usual roles. A designer can analyze customer data.
+An engineer can draft launch copy. A marketer can build a prototype. So what if Slack
+didn't just help us talk about work? What if Slack could take a conversation, figure out
+what needs to happen next, and get it started? There are three elements to make this
+work.
+
+A twin that represents you, a producer that turns discussion into work, and Reins, where
+you decide what an AI can do on its own and what needs your approval. Let's see what
+that looks like for Janice. She's a product lead at Parcelo, helping customers find
+contact information for their sales leads. People across the company turn to her for
+answers, updates, and decisions. She knows the details and remembers why decisions were
+made, but keeping everyone moving takes time away from her high leverage work.
+
+But Janice has a secret. She has a twin. So let's see what's waiting for her on Monday
+morning. So it's Monday morning, and her twin has already handled 30 questions while she
+was away. But one still needs her judgment. Janice is launching a feature that
+automatically finds contact information for sales leads. Over the weekend, a pilot
+customer uploaded 5,000 leads, but only had enough credits for 2,000. Engineering is
+asking how to handle this use case. Her twin brings her the options and what they mean
+for Thursday's launch. Since Thursday is only three days away, she wants to have a call
+with Jonas to work through the details of the customer experience. The first topic they
+work through is design. The design agent drafts mockups as they talk, while the producer
+turns their conversation into Jira tickets, test cases, and support drafts. Before they
+settle on the solution, they both want to understand what Maya heard from the pilot
+customer. She isn't on the call, so the producer asks Maya's twin to bring the feedback
+they need to make the right decision.
+
+Janice and Jonas focus on getting the experience right. The agents handle the work
+around them. Janice approves the solution, and the work prepared during the call is
+saved and sent to the system of record. She doesn't leave the conversation with the list
+of follow-up tasks. She just confirms the decision, and the work is already prepared. On
+Saturday, Devin and Sales ask whether Thursday's launch was still on track. Her twin
+answered with what it knew, while making it clear that Janice still had a decision to
+make. Now that she's confirmed, it goes back to Devin with the update, without Janice
+having to remember who was waiting. But why would Janice let something speak for her?
+
+Reins is how Janice stays in control. She can see what her twin has done, correct it,
+and decide what it can handle without her. As she builds confidence in its work, she can
+give it more responsibility. Some decisions still need her approval, and company rules
+still apply. But she doesn't have to trust it with everything to get the most value from
+it. People are getting used to asking AI before asking a colleague. With the twin, they
+can get answers from Janice's knowledge without interrupting her. We're also moving away
+from giving AI individual tasks to trusting it with more autonomous work.
+
+Janice makes a decision, the agent turns it into specs, tickets, and whatever else the
+team needs next. Retrieval helps agents find the relevant context, tool use lets them
+act on it, and agent to agent communication lets them get answers from another twin.
+Slack supplies the reasoning behind that work, what was decided, why, and what was
+promised. That means fewer messages asking for answers, fewer calls to check progress,
+and less chasing people to get things done. When people do need to talk, the agents turn
+that conversation into work in real time. Imagine a week with 30 fewer interruptions and
+zero follow-ups to remember. Your team gets what they need, you get the time and the
+headspace to focus on where you can make the biggest impact. Slack's mission is to make
+work life simpler, more pleasant, and more productive. That means fewer interruptions to
+get an answer, fewer follow-ups to make a decision, and less time catching up before you
+can contribute.
+
+People will still come together for the questions that need their judgment, and while
+they talk, the producer will turn their decisions into work. And afterwards, their twins
+will update the people who need to know. That's how we make most conversations
+unnecessary. By taking care of the questions and coordinations that call to them.
+Imagine starting Monday ready to contribute because catching up is already taken care
+of.
+```
+
+---
+
+<!-- Source: https://kennethjohnsontech.github.io/writing/i-bought-a-micro-saas.html -->
+
+ESSAY · BUILD VS. BUY · SEPT 2026
+
+# I bought a micro-SaaS instead of building it. I'd do it again.
+
+AI made code cheap. It didn't make customers, working infrastructure, or time cheap.
+
+By Ken Johnson
+
+Anyone can build anything now. I know because I do it. Earlier this year I built LeadQuest, a production SaaS product, by myself with Claude Code. No engineers.
+
+So people expect me to say building always wins. I don't think it does. AI made code cheap, and that moved the hard part somewhere else: customers who already pay, infrastructure that already works, and time. When you can buy those for less than it would cost to earn them, buy them.
+
+I made this call the way I'd make any product decision, by working through why it mattered, what problem we were solving, which options we had, and what could go wrong.
+
+## Why it mattered
+
+I'm the lead product manager at a company that runs a portfolio of sales and lead-gen tools. The strategy was simple: be the place a small team goes to run outbound, start to finish.
+
+We were two-thirds of the way there. LazyLeadz found leads. Airfive handled customer support. Nothing in between sent the emails.
+
+## The problem
+
+Our customers are founders, small sales teams, and agencies running their own outbound, with no sales-ops person to stitch tools together. Their workflow broke in the middle. They'd find leads with us, then leave to send cold email somewhere else. It happened on every campaign they ran, and every time they left, a competitor got a shot at becoming their whole stack.
+
+I asked our community whether they wanted a sending tool inside our suite. They did, and we had the marketing partners to sell one the day it existed. The demand and the distribution were already there. The product wasn't.
+
+## The options
+
+I looked at three ways to close the gap.
+
+| Option | Effort | Impact | Time to revenue |
+|---|---|---|---|
+| Build it in-house | High. Our engineers were committed to the products we already had. | High, eventually | Months |
+| Integrate a third-party sender | Low | Low. Customers still leave, and we don't own the revenue. | Weeks |
+| Buy a working product | Low to medium | High | Weeks |
+
+AI changes the first row less than people think. It gets you to a v1 faster. It doesn't get you deliverability, inbox warmup, sender reputation, or 100 paying customers, and in cold email those decide whether the product works at all.
+
+## The deal
+
+Mailead was listed on a startup marketplace. Two founders had built it during the cold-outreach boom, got to about 100 paying customers, turned a profit, and stalled around $1K MRR. The product worked. They couldn't get it in front of more people, and that was the one thing we were best at.
+
+I paid $10K up front. Then I kept both founders on for three months to integrate Mailead into our suite.
+
+That meant the two engineers who knew the codebase better than anyone were still there at the exact moment I needed them. The deal got me a working product, its customers, and a three-month handoff from the people who built it.
+
+## What could go wrong?
+
+- **It was built in Bubble.** Most buyers would read no-code as a red flag. For us it was a green one: our whole portfolio runs on Bubble and our developers work in it every day. No rewrite, cheap integration.
+- **It wasn't built to scale.** The architecture topped out at a few thousand users, and the email stack would get expensive as we grew. I mapped where engineering had to go first and put it on the roadmap before we signed.
+- **The knowledge walks out the door.** Founders usually leave after an acquisition and take the context with them. Keeping them on for three months solved that.
+- **Surprises diligence can't catch.** There were a few. We fixed them on a product customers were already paying for, which is a much better problem than building one and hoping they will.
+
+## What happened
+
+I launched Mailead to our community and brought in $45,000 in the first week. Over the next 12 months it did about $650,000 in revenue.
+
+## When I'd buy instead of build
+
+I'd buy when:
+
+- You have the distribution and the target doesn't. Their weakness should be your strength.
+- The product works and people pay for it, so demand isn't a guess.
+- It fits your stack, and your team can run it from day one.
+- Time is your real constraint, not money or ideas.
+
+I'd build when the product itself is the bet: nothing out there does what you need, or figuring out what to build is the goal. That's what LeadQuest was, and that's why I built it.
+
+Mailead was a different kind of bet. The product already existed, and I had the customers it was missing. I'd buy it again tomorrow.
+
+## What this means for you
+
+If you have an audience and a gap in your product, look at what's for sale before you open Claude Code. The micro-SaaS products that stall usually stall because their founders couldn't find customers. If distribution is the thing you already have, those stalled products are your cheapest path to a new line of revenue.
+
+## Work with me
+
+I help founders decide which product bets are worth making, de-risk them fast, and turn them into revenue. If you're weighing a build-vs-buy call or looking at a micro-SaaS to acquire, send me a message on [LinkedIn](https://www.linkedin.com/in/kennethdjohnson/) or find me on X at [@Kenbuildsthings](https://x.com/Kenbuildsthings).
+
+[Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)
+
+---
+
+<!-- Source: https://kennethjohnsontech.github.io/writing/how-to-almost-fully-automate-a-b2b-newsletter.html -->
+
+ESSAY · AI BUILD · OCT 2026
+
+# How to (almost) fully automate a B2B newsletter
+
+6 systems, 5 product decisions, and the morning it failed without telling anyone
+
+By Ken Johnson
+
+![Cover art for How to (almost) fully automate a B2B newsletter, with sample cards for a founder story, a list of daily leads, and a draft ready by 7:00 for a person to send.](https://kennethjohnsontech.github.io/images/writing/ai-newsletter/cover.jpg)
+
+My client had 18,000 newsletter subscribers they hadn't emailed in a while.
+
+That's a big list to leave quiet. They wanted a daily email that would do two jobs: wake the list back up, and turn readers into users of their product, a B2B lead generation tool.
+
+The bet was simple. Useful stories every morning give people a reason to open. Personalized leads give them a reason to sign up.
+
+I built it for them with Codex, Claude, and Grok Bot. Today it runs almost entirely on autopilot: a finished draft lands in beehiiv every morning, and one person reads it and presses send.
+
+This post covers what's in the email, the five product decisions that shaped it, how I keep it on the rails, and the morning it failed anyway.
+
+## What lands in the inbox
+
+Six systems put each issue together:
+
+1. **Founder Stories.** Grok Bot scans X for the latest wins from founders and indie hackers, starting with posts my client bookmarks. Each story is broken into three quick parts: what they did, how they got customers, and what you can try today. Think Hacker News or Indie Hackers, summarized and in your inbox.
+2. **Who to Follow.** One builder with under 10,000 followers who builds in public. We never print the follower count. It's how we choose people, and saying it could read as belittling.
+3. **Daily Leads.** Subscribers who share their business website get up to five leads matched to their business. No subscriber gets the same lead twice.
+4. **Signup Capture.** Subscribers without a website get a prompt to add one.
+5. **Morning Draft.** A dated draft is ready in beehiiv by 7am with the stories and leads already in it.
+6. **Human in the Loop.** My client reviews, edits, and sends.
+
+![A sample of the daily leads grid with made-up names, companies, and emails.](https://kennethjohnsontech.github.io/images/writing/ai-newsletter/daily-leads.jpg)
+
+*An illustration with made-up names. Every reader sees their own five.*
+
+## Five product decisions, and what each one cost
+
+### 1. I said no to the shiny algorithm
+
+The product already matched leads to a business for its reports. On day one, I pointed out that we could already generate custom reports automatically. We just needed the leads inside the daily newsletter. So the newsletter reuses the existing matcher and its filters. I rejected adding a new matching algorithm. The cost: the newsletter's leads are only as good as the reports. The win: one source of truth, and a much smaller build.
+
+### 2. AI never gets the send button
+
+The system never schedules or sends anything. It prepares the draft, and my client sends it. AI puts the pieces together. My client is the judgment and verification layer. A draft can be fixed. A sent email can't. The cost: it's not fully hands-off. I'm fine with that.
+
+### 3. The leads we burn on purpose
+
+Once a send might have happened, those leads are marked used for that subscriber, even if we can't confirm delivery. Some leads get thrown away. Nobody gets the same lead twice. For a product that sells fresh leads, a repeat costs more than a skipped one.
+
+### 4. Make them click twice
+
+The list uses double opt-in, and I kept it. A confirmed email is a better signal that someone actually wants their leads, and it filters out tire kickers and spam signups. Every confirmed signup starts a lead report, so I want that signal before we do the work. It's safety insurance. The cost: some real people never confirm.
+
+### 5. Less is more
+
+Grok writes two or three stories when the evidence is there, and fewer when it isn't. A story needs a concrete milestone and a real account of how they got customers. A revenue screenshot with no "how" doesn't make the cut. The cost: some mornings the section runs shorter. Two strong stories beat three weak ones.
+
+## How it stays on the rails
+
+Getting Grok to write a good story took a day. Getting it to do that every morning, without me checking, took a few more days. Most of that time went into these five things.
+
+- **Context engineering.** Grok runs on a versioned context pack that lives on its own computer, not on a long prompt. It's a set of markdown files, each with one job: brand and voice, my client's real X posts as voice examples, target profiles and example stories, the rules for which stories qualify, the exact email format, and how to review, report, and run the daily routine. A README tells Grok which files to read and in what order.
+- **Guardrails in code.** The prompt describes the rules, and the code enforces them. Grok's editor can only add content to an unsent draft. It can't send, schedule, change the audience, or touch the leads.
+- **Evals.** I started with error analysis: reading real drafts, marking each one pass or fail, and naming what went wrong. Each failure became a check. Objective ones run in code on every draft: formatting, banned punctuation, and whether the copy is new or recycled. Failures we've hit, including the one below, are now regression tests. Subjective calls, like tone and whether a story is worth telling, stay with a person: my client reviews every issue before it goes out.
+- **Observability.** After every write, the system reads the draft back and checks the stories, the leads, and the audience. A finished run and a correct draft are tracked as separate signals, and since the failure below, a run that comes back empty sends one alert.
+- **Cross-model review.** Codex wrote most of the code. Claude reviewed it. I had each one check the other's work, and more than once one caught the other assuming something it hadn't verified.
+
+![The context pack file list next to the five rails: context engineering, guardrails in code, evals, observability, cross-model review.](https://kennethjohnsontech.github.io/images/writing/ai-newsletter/rails.jpg)
+
+## The morning it failed without telling anyone
+
+Even with those rails, it broke once. One morning, I opened beehiiv and found two drafts, one for that day and one for the next. Both had their leads. Neither had a single story.
+
+My first guess was that Grok Bot hadn't run. My desktop app had been asking for an update.
+
+It had run. That morning, Grok looked at 14 candidate stories and rejected all of them. Seven failed on evidence or fit. The other seven were marked "already featured." They hadn't been. They were sitting in unsent drafts from the two days before, and the bot treated "in a draft" as "published." The run ended, the scheduler called it a success, and nobody was notified, because the draft hadn't changed.
+
+![A run log: 14 candidate stories, 7 wrongly marked already featured, 0 written, run status success, nobody notified.](https://kennethjohnsontech.github.io/images/writing/ai-newsletter/failure.jpg)
+
+I didn't want a one-time fix. I wanted a system that couldn't fail that way again. The fix separates "drafted" from "published," carries good stories forward from unsent issues, and checks the draft itself instead of trusting that the run finished.
+
+## What we measure
+
+We're three weeks in, so the first real numbers come next month. These are the three we'll judge it by, one for each job the email has to do.
+
+1. **Reactivation rate.** The share of quiet subscribers who open or click in their first few issues. The first job is waking the list up. If they don't open, nothing else matters.
+2. **Website adds.** The share of readers who add their business website. That's the moment the email becomes theirs, with leads matched to their business. It's our activation milestone: the first moment the product shows its value.
+3. **Signups.** Free accounts created from the newsletter. The second job is turning readers into users, and this is the number the business cares about.
+
+We also watch unsubscribes and spam complaints. A daily email that grows signups while it burns the list isn't a win. Those are our guardrail metrics.
+
+AI builds the draft. My client sends it.
+
+If you're a founder with a quiet list, or an AI workflow you want built with a product lens, [message me on LinkedIn](https://www.linkedin.com/in/kennethdjohnson/).

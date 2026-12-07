@@ -350,22 +350,13 @@
 
   icons.forEach((icon) => {
     makeDraggable(icon, icon);
+    // One click, tap or Enter opens an icon, so people and browser agents that
+    // never double-click still get in. The extra clicks of a double-click are
+    // ignored, so an old habit doesn't open a link twice.
     icon.addEventListener('click', (event) => {
       event.preventDefault();
-      if (icon.dataset.justDragged) return;
-      // Keyboard (detail 0) and touch open on a single activation; mouse needs a double-click.
-      if (event.detail === 0 || mobile.matches || icon.dataset.touch) {
-        activate(icon);
-      } else {
-        selectIcon(icon);
-      }
-    });
-    icon.addEventListener('pointerdown', (event) => {
-      if (event.pointerType === 'touch') icon.dataset.touch = '1';
-      else delete icon.dataset.touch;
-    });
-    icon.addEventListener('dblclick', (event) => {
-      event.preventDefault();
+      if (icon.dataset.justDragged || event.detail > 1) return;
+      selectIcon(icon);
       activate(icon);
     });
   });
@@ -574,6 +565,114 @@
   document.querySelector('[data-term]').addEventListener('click', (event) => {
     if (!event.target.closest('a') && !window.getSelection().toString()) termInput.focus();
   });
+
+  /* ---------- WebMCP: tools for agents in the browser ---------- */
+  // Browsers that support WebMCP let an AI agent call these instead of
+  // clicking through windows. They only read what is already on the page.
+  const SITE = 'https://kennethjohnsontech.github.io/';
+  const textOf = (el) => (el ? el.textContent.replace(/\s+/g, ' ').trim() : '');
+  const abs = (href) => new URL(href, SITE).href;
+  const reply = (data) => ({ content: [{ type: 'text', text: JSON.stringify(data, null, 2) }] });
+
+  function caseStudies() {
+    return [...document.querySelectorAll('.file-list a[data-project]')].map((a) => {
+      const pane = document.querySelector(`[data-pane="${a.dataset.project}"]`);
+      const heading = pane.querySelector('h2').cloneNode(true);
+      heading.querySelector('small')?.remove();
+      const label = a.cloneNode(true);
+      label.querySelector('small')?.remove();
+      const slug = a.getAttribute('href').replace(/^work\//, '').replace(/\.html$/, '');
+      return {
+        slug,
+        name: textOf(label),
+        headline: textOf(heading),
+        tags: textOf(pane.querySelector('.tags')).split(' · '),
+        summary: textOf(pane.querySelector('p:not(.tags):not(.stat)')),
+        highlight: textOf(pane.querySelector('.stat')).replace(/^★\s*/, ''),
+        url: abs(a.getAttribute('href')),
+        markdown: abs(`work/${slug}.md`),
+        live_site: [...pane.querySelectorAll('a')].map((l) => l.href).find((h) => !h.startsWith(SITE) && !h.includes(location.host)) || null,
+      };
+    });
+  }
+
+  const AGENT_TOOLS = [
+    {
+      name: 'list_case_studies',
+      title: 'List case studies',
+      description: "List Ken Johnson's case studies (MailLead, LazyLeadz, LeadQuest, Slack Reimagined) with headline results and links. Revenue figures are approximate 12-month totals from Ken's work records, not audited results.",
+      inputSchema: { type: 'object', properties: {} },
+      annotations: { readOnlyHint: true },
+      execute: async () => reply(caseStudies()),
+    },
+    {
+      name: 'get_case_study',
+      title: 'Read a case study',
+      description: 'Get the full text of one of Ken Johnson\'s case studies as Markdown.',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          slug: {
+            type: 'string',
+            enum: ['maillead', 'lazyleadz', 'leadquest', 'slack-reimagined'],
+            description: 'Which case study to read.',
+          },
+        },
+        required: ['slug'],
+      },
+      annotations: { readOnlyHint: true },
+      execute: async ({ slug } = {}) => {
+        const study = caseStudies().find((c) => c.slug === slug);
+        if (!study) return reply({ error: `Unknown case study "${slug}". Use list_case_studies to see the options.` });
+        // Same-origin path, so this also works on a preview or a future custom domain.
+        const res = await fetch(`work/${study.slug}.md`);
+        if (!res.ok) return reply({ error: `Could not load ${study.markdown} (${res.status}).`, url: study.url });
+        return { content: [{ type: 'text', text: await res.text() }] };
+      },
+    },
+    {
+      name: 'list_writing',
+      title: 'List writing',
+      description: "List Ken Johnson's essays and Substack posts, newest first, with links.",
+      inputSchema: { type: 'object', properties: {} },
+      annotations: { readOnlyHint: true },
+      execute: async () => reply([...document.querySelectorAll('#writing .details li a')].map((a) => {
+        const local = a.href.startsWith(SITE) || a.getAttribute('href').startsWith('writing/');
+        return {
+          title: textOf(a.querySelector('span:not(.px-icon)')),
+          where: local ? 'Essay on this site' : 'Substack',
+          url: abs(a.getAttribute('href')),
+          markdown: local ? abs(a.getAttribute('href').replace(/\.html$/, '.md')) : null,
+        };
+      })),
+    },
+    {
+      name: 'get_contact_info',
+      title: 'How to contact Ken',
+      description: 'Get how to reach Ken Johnson about product management roles or fractional and advisory work, plus his public profiles.',
+      inputSchema: { type: 'object', properties: {} },
+      annotations: { readOnlyHint: true },
+      execute: async () => reply({
+        name: 'Ken Johnson',
+        role: 'Senior product manager and product builder',
+        open_to: 'Product management roles and select fractional and advisory work',
+        best_way_to_reach: { channel: 'LinkedIn message', url: LINKS.linkedin },
+        profiles: { linkedin: LINKS.linkedin, x: LINKS.x, github: LINKS.github, substack: LINKS.substack },
+        full_text: abs('llms-full.txt'),
+      }),
+    },
+  ];
+
+  const modelContext = document.modelContext || navigator.modelContext;
+  if (modelContext && typeof modelContext.registerTool === 'function') {
+    AGENT_TOOLS.forEach((tool) => {
+      try {
+        Promise.resolve(modelContext.registerTool(tool)).catch(() => {});
+      } catch (err) {
+        // An older or different WebMCP build; the page works the same without it.
+      }
+    });
+  }
 
   /* ---------- boot ---------- */
   document.body.classList.add('js');

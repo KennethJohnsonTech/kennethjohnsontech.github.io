@@ -1,8 +1,8 @@
 ---
-title: I Bought a Micro-SaaS Instead of Building It | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/writing/i-bought-a-micro-saas.html
-author: Ken Johnson
-description: Anyone can build anything with AI now. Ken Johnson explains why he still bought a working micro-SaaS instead of building it, and when buying beats building.
+title: "I Bought a Micro-SaaS Instead of Building It | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/writing/i-bought-a-micro-saas.html"
+author: "Ken Johnson"
+description: "Anyone can build anything with AI now. Ken Johnson explains why he still bought a working micro-SaaS instead of building it, and when buying beats building."
 ---
 
 ESSAY · BUILD VS. BUY · SEPT 2026

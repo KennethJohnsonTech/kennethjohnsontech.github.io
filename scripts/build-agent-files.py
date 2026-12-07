@@ -14,6 +14,7 @@ committed.
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from html.parser import HTMLParser
@@ -311,15 +312,12 @@ def main() -> int:
     for rel in PAGES:
         page, body = convert(rel)
         title = collapse(page.title)
-        front = [
-            "---",
-            f"title: {title}",
-            f"canonical: {page.canonical}",
-            "author: Ken Johnson",
-        ]
+        meta = {"title": title, "canonical": page.canonical, "author": "Ken Johnson"}
         if page.description:
-            front.append(f"description: {page.description}")
-        front.append("---")
+            meta["description"] = page.description
+        # A JSON string is a valid YAML double-quoted scalar, so values with
+        # ": " or quotes in them still parse.
+        front = ["---"] + [f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in meta.items()] + ["---"]
         mirror = "\n".join(front) + "\n\n" + body + "\n"
         mirror_path(rel).write_text(mirror, encoding="utf-8")
         print(f"wrote {mirror_path(rel).relative_to(ROOT)}")

@@ -1,8 +1,8 @@
 ---
-title: LazyLeadz | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/work/lazyleadz.html
-author: Ken Johnson
-description: Ken Johnson's LazyLeadz case study: hiring an engineer, arranging a data deal, and designing a lead-data product.
+title: "LazyLeadz | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/work/lazyleadz.html"
+author: "Ken Johnson"
+description: "Ken Johnson's LazyLeadz case study: hiring an engineer, arranging a data deal, and designing a lead-data product."
 ---
 
 02 · LAZYLEADZ · 140M RECORDS · 2–3 MONTHS

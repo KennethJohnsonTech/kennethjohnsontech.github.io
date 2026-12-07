@@ -1,8 +1,8 @@
 ---
-title: Writing | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/writing.html
-author: Ken Johnson
-description: Essays by Ken Johnson on product bets, hiring your first PM, building with AI, and buying a micro-SaaS, plus his Substack.
+title: "Writing | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/writing.html"
+author: "Ken Johnson"
+description: "Essays by Ken Johnson on product bets, hiring your first PM, building with AI, and buying a micro-SaaS, plus his Substack."
 ---
 
 Selected Writing

@@ -1,8 +1,8 @@
 ---
-title: Slack Reimagined | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/work/slack-reimagined.html
-author: Ken Johnson
-description: Ken Johnson's LCA interview case study: an AI-native Slack concept explored through Twin, Producer, and Reins, with a video walkthrough and interactive deck.
+title: "Slack Reimagined | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/work/slack-reimagined.html"
+author: "Ken Johnson"
+description: "Ken Johnson's LCA interview case study: an AI-native Slack concept explored through Twin, Producer, and Reins, with a video walkthrough and interactive deck."
 ---
 
 04 · SLACK REIMAGINED · PRODUCT STRATEGY CONCEPT

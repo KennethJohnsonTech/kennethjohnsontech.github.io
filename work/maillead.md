@@ -1,8 +1,8 @@
 ---
-title: MailLead | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/work/maillead.html
-author: Ken Johnson
-description: Ken Johnson's MailLead case study: the build-versus-buy decision, acquisition evaluation, and product and go-to-market work.
+title: "MailLead | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/work/maillead.html"
+author: "Ken Johnson"
+description: "Ken Johnson's MailLead case study: the build-versus-buy decision, acquisition evaluation, and product and go-to-market work."
 ---
 
 01 · MAILLEAD · ~$650K REVENUE · 12 MONTHS

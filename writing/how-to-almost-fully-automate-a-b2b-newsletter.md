@@ -1,8 +1,8 @@
 ---
-title: How to (almost) fully automate a B2B newsletter | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/writing/how-to-almost-fully-automate-a-b2b-newsletter.html
-author: Ken Johnson
-description: How Ken Johnson built a daily B2B newsletter that runs almost on autopilot with Grok, Codex, and Claude: 6 systems, 5 product decisions, and one silent failure.
+title: "How to (almost) fully automate a B2B newsletter | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/writing/how-to-almost-fully-automate-a-b2b-newsletter.html"
+author: "Ken Johnson"
+description: "How Ken Johnson built a daily B2B newsletter that runs almost on autopilot with Grok, Codex, and Claude: 6 systems, 5 product decisions, and one silent failure."
 ---
 
 ESSAY · AI BUILD · OCT 2026

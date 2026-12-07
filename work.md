@@ -1,8 +1,8 @@
 ---
-title: Selected Work | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/work.html
-author: Ken Johnson
-description: Explore Ken Johnson's product work on MailLead, LazyLeadz, and LeadQuest, plus Slack Reimagined, an AI-native strategy concept.
+title: "Selected Work | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/work.html"
+author: "Ken Johnson"
+description: "Explore Ken Johnson's product work on MailLead, LazyLeadz, and LeadQuest, plus Slack Reimagined, an AI-native strategy concept."
 ---
 
 Selected Work

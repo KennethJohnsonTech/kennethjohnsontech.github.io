@@ -1,8 +1,8 @@
 ---
-title: Ken Johnson | Product Bets That Pay Off
-canonical: https://kennethjohnsontech.github.io/
-author: Ken Johnson
-description: Ken Johnson helps startups and founders with product management, product strategy, and solving problems with software or AI.
+title: "Ken Johnson | Product Bets That Pay Off"
+canonical: "https://kennethjohnsontech.github.io/"
+author: "Ken Johnson"
+description: "Ken Johnson helps startups and founders with product management, product strategy, and solving problems with software or AI."
 ---
 
 # Hi, I'm Ken.

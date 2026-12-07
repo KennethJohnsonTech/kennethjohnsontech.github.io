@@ -1,8 +1,8 @@
 ---
-title: LeadQuest | Ken Johnson
-canonical: https://kennethjohnsontech.github.io/work/leadquest.html
-author: Ken Johnson
-description: Ken Johnson's LeadQuest case study: building a GTM product workflow with AI coding agents.
+title: "LeadQuest | Ken Johnson"
+canonical: "https://kennethjohnsontech.github.io/work/leadquest.html"
+author: "Ken Johnson"
+description: "Ken Johnson's LeadQuest case study: building a GTM product workflow with AI coding agents."
 ---
 
 03 · LEADQUEST · SOLO BUILD · AI AGENTS

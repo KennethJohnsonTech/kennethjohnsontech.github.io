@@ -15,6 +15,19 @@ Live site: [kennethjohnsontech.github.io](https://kennethjohnsontech.github.io/)
 - `styles.css` - shared window chrome, desktop layout, and the inner-page reskin
 - `signature.png` - signature image used on the home page
 
+## Files for AI agents
+
+- `llms.txt` - short, hand-written index of the site for LLMs
+- `llms-full.txt` - the full text of every page in one file (generated)
+- `*.md` next to each page - a Markdown copy of that page, linked from its `<head>` (generated)
+- `desktop.js` also registers read-only WebMCP tools (`list_case_studies`, `get_case_study`, `list_writing`, `get_contact_info`) for browsers that support them
+
+After changing any page, regenerate the Markdown files and commit them:
+
+```bash
+python3 scripts/build-agent-files.py
+```
+
 ## Local Preview
 
 Run a static server from the repo root:

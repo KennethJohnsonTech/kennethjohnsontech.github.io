@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kennethjohnsontech.github.io/</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/work.html</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/work/slack-reimagined.html</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/writing.html</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/writing/how-to-almost-fully-automate-a-b2b-newsletter.html</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/writing/i-bought-a-micro-saas.html</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/work/maillead.html</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/work/lazyleadz.html</loc></url>
-  <url><loc>https://kennethjohnsontech.github.io/work/leadquest.html</loc></url>
+  <url><loc>https://kennethjohnsontech.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/work.html</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/work/maillead.html</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/work/lazyleadz.html</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/work/leadquest.html</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/work/slack-reimagined.html</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/writing.html</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/writing/i-bought-a-micro-saas.html</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://kennethjohnsontech.github.io/writing/how-to-almost-fully-automate-a-b2b-newsletter.html</loc><lastmod>2026-10-14</lastmod></url>
 </urlset>

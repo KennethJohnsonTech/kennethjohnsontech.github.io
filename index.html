@@ -6,6 +6,8 @@
     <title>Ken Johnson | Product Bets That Pay Off</title>
     <meta name="description" content="Ken Johnson helps startups and founders with product management, product strategy, and solving problems with software or AI.">
     <link rel="canonical" href="https://kennethjohnsontech.github.io/">
+    <link rel="alternate" type="text/markdown" href="/index.md" title="This page as Markdown">
+    <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full site text for LLMs">
     <meta property="og:title" content="Ken Johnson | Product Bets That Pay Off">
     <meta property="og:description" content="Ken Johnson helps startups and founders with product management, product strategy, and solving problems with software or AI.">
     <meta property="og:url" content="https://kennethjohnsontech.github.io/">
@@ -40,6 +42,18 @@
             "https://itskenjohnson.substack.com/",
             "https://kenjohnsonproductmanager.lovable.app/"
           ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Professional inquiries",
+            "url": "https://www.linkedin.com/in/kennethdjohnson/",
+            "availableLanguage": "English"
+          },
+          "subjectOf": [
+            { "@id": "https://kennethjohnsontech.github.io/work/maillead.html#case-study" },
+            { "@id": "https://kennethjohnsontech.github.io/work/lazyleadz.html#case-study" },
+            { "@id": "https://kennethjohnsontech.github.io/work/leadquest.html#case-study" },
+            { "@id": "https://kennethjohnsontech.github.io/work/slack-reimagined.html#case-study" }
+          ],
           "knowsAbout": [
             "Product management",
             "Product strategy",
@@ -70,35 +84,35 @@
     <script src="desktop.js" defer></script>
   </head>
   <body class="desk-body">
-    <div class="desktop" id="desktop">
+    <main class="desktop" id="desktop">
 
       <!-- Desktop icons. Each is a real link, so the site still works without JavaScript. -->
       <nav class="desk-icons" aria-label="Desktop">
-        <a class="desk-icon" href="work.html" data-open="work" style="--x: 4%; --y: 7%">
+        <a class="desk-icon" href="work.html" aria-label="work: case studies" data-open="work" style="--x: 4%; --y: 7%">
           <span class="px-icon" data-icon="folder" aria-hidden="true"></span>
           <span class="desk-label">work</span>
         </a>
-        <a class="desk-icon" href="writing.html" data-open="writing" style="--x: 4%; --y: 26%">
+        <a class="desk-icon" href="writing.html" aria-label="writing: essays and Substack posts" data-open="writing" style="--x: 4%; --y: 26%">
           <span class="px-icon" data-icon="folder" aria-hidden="true"></span>
           <span class="desk-label">writing</span>
         </a>
-        <a class="desk-icon" href="#about" data-open="about" style="--x: 11%; --y: 46%">
+        <a class="desk-icon" href="#about" aria-label="about.txt: about Ken" data-open="about" style="--x: 11%; --y: 46%">
           <span class="px-icon" data-icon="doc" aria-hidden="true"></span>
           <span class="desk-label">about.txt</span>
         </a>
-        <a class="desk-icon" href="#bin" data-open="bin" style="--x: 15%; --y: 72%">
+        <a class="desk-icon" href="#bin" aria-label="Recycle Bin: ideas Ken said no to" data-open="bin" style="--x: 15%; --y: 72%">
           <span class="px-icon" data-icon="bin" aria-hidden="true"></span>
           <span class="desk-label">Recycle Bin</span>
         </a>
-        <a class="desk-icon" href="https://www.linkedin.com/in/kennethdjohnson/" data-href="https://www.linkedin.com/in/kennethdjohnson/" style="--x: 85%; --y: 8%">
+        <a class="desk-icon" href="https://www.linkedin.com/in/kennethdjohnson/" data-href="https://www.linkedin.com/in/kennethdjohnson/" aria-label="say-hi.url: message Ken on LinkedIn" style="--x: 85%; --y: 8%">
           <span class="px-icon" data-icon="mail" aria-hidden="true"></span>
           <span class="desk-label">say-hi.url</span>
         </a>
-        <a class="desk-icon" href="https://kenjohnsonproductmanager.lovable.app/" data-href="https://kenjohnsonproductmanager.lovable.app/" title="Look around my office: an interactive portfolio" style="--x: 88%; --y: 32%">
+        <a class="desk-icon" href="https://kenjohnsonproductmanager.lovable.app/" data-href="https://kenjohnsonproductmanager.lovable.app/" title="Look around my office: an interactive portfolio" aria-label="office.lnk: Ken's interactive office portfolio" style="--x: 88%; --y: 32%">
           <span class="px-icon" data-icon="house" aria-hidden="true"></span>
           <span class="desk-label">office.lnk</span>
         </a>
-        <a class="desk-icon" href="#terminal" data-open="terminal" style="--x: 77%; --y: 62%">
+        <a class="desk-icon" href="#terminal" aria-label="terminal.exe: command line" data-open="terminal" style="--x: 77%; --y: 62%">
           <span class="px-icon" data-icon="terminal" aria-hidden="true"></span>
           <span class="desk-label">terminal.exe</span>
         </a>
@@ -120,13 +134,18 @@
             </div>
           </div>
           <p class="hello-copy">I work like a one-person product studio: acquisitions, 0→1 launches, and production software I build solo with AI coding agents. I help founders decide where to put their time and money.</p>
+          <ul class="hello-proof" aria-label="Selected results">
+            <li><a href="work/maillead.html">MailLead</a>: bought a stalled cold-email product for $10K up front; about $650K in revenue over the next 12 months.</li>
+            <li><a href="work/lazyleadz.html">LazyLeadz</a>: one Figma screen to a 140M-record lead-data product in 2–3 months; about $250K in 12 months.</li>
+            <li><a href="work/leadquest.html">LeadQuest</a>: a production SaaS I took from spec to production solo with Claude Code and Codex.</li>
+          </ul>
           <p class="status-field"><span class="status-dot" aria-hidden="true"></span>Open to PM roles + select fractional work</p>
           <div class="btn-row">
             <a class="btn" href="https://www.linkedin.com/in/kennethdjohnson/">Say hi on LinkedIn</a>
             <a class="btn" href="work.html" data-open="work">See work</a>
             <a class="btn" href="writing.html" data-open="writing">Read writing</a>
           </div>
-          <p class="hint">Double-click the icons to look around. Drag them too.</p>
+          <p class="hint">Click the icons to look around. Drag them too.</p>
         </div>
       </section>
 
@@ -282,7 +301,7 @@
           <p class="hint">3 items. Saying no is part of the job.</p>
         </div>
       </section>
-    </div>
+    </main>
 
     <!-- Taskbar -->
     <footer class="taskbar">

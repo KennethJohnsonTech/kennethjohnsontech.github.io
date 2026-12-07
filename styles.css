@@ -378,6 +378,34 @@ html:not(.js) .desktop .win:not(.win-terminal):target {
   margin: 16px 0 0;
 }
 
+.hello-proof {
+  display: grid;
+  gap: 6px;
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border: 1px solid var(--win-edge);
+  background: var(--field);
+  box-shadow: var(--bevel-in);
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.hello-proof li {
+  padding-left: 18px;
+  text-indent: -18px;
+}
+
+.hello-proof li::before {
+  content: '★ ';
+  color: var(--select);
+}
+
+.hello-proof a {
+  color: var(--link);
+  font-weight: 700;
+}
+
 .status-field {
   display: inline-flex;
   align-items: center;

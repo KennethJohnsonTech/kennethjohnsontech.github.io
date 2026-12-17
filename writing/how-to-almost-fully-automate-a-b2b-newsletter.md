@@ -11,7 +11,7 @@ ESSAY · AI BUILD · OCT 2026
 
 6 systems, 5 product decisions, and the morning it failed without telling anyone
 
-By Ken Johnson
+By Ken Johnson · Published Oct 14, 2026
 
 ![Cover art for How to (almost) fully automate a B2B newsletter, with sample cards for a founder story, a list of daily leads, and a draft ready by 7:00 for a person to send.](https://kennethjohnsontech.github.io/images/writing/ai-newsletter/cover.jpg)
 

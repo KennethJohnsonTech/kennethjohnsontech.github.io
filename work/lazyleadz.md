@@ -11,7 +11,7 @@ description: "Ken Johnson's LazyLeadz case study: hiring an engineer, arranging 
 
 I hired the engineer, sourced the data, expanded the design, and owned delivery of a searchable, exportable lead database.
 
-By Ken Johnson
+By Ken Johnson · Updated Sep 25, 2026
 
 ![LazyLeadz's public search interface, with Search, Local Search, and Chrome Extension modes.](https://kennethjohnsontech.github.io/images/work/lazyleadz-search-2026-09-20.png)
 

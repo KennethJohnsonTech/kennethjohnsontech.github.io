@@ -9,6 +9,10 @@ Selected Work
 
 # Product decisions, from concept to launch.
 
+Four case studies from my product work: buying a stalled cold-email product, launching a lead-data product from one Figma screen, building a production SaaS solo with AI coding agents, and an AI-native Slack concept for an interview. Each one covers the bet, what I did, and what happened.
+
+By Ken Johnson · Updated Dec 17, 2026
+
 01 · MAILLEAD · ~$650K REVENUE · 12 MONTHS
 
 [Buying the missing step in the funnel.](https://kennethjohnsontech.github.io/work/maillead.html)

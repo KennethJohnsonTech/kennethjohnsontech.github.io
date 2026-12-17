@@ -5,6 +5,8 @@ author: "Ken Johnson"
 description: "Ken Johnson helps startups and founders with product management, product strategy, and solving problems with software or AI."
 ---
 
+![Pixel-art portrait of Ken](https://kennethjohnsontech.github.io/images/avatar.svg)
+
 # Hi, I'm Ken.
 
 Senior PM who makes product bets that pay off
@@ -82,5 +84,7 @@ I'm Ken Johnson, a senior PM and product builder who operates like a one-person 
 I've been building LeadQuest entirely solo with AI coding agents. Before that: 0→1 launches, M&A sourcing, and leading engineering teams.
 
 I work with startups and founders on product management, product strategy, and solving problems with software or AI. I'm open to product management roles and select fractional and advisory work.
+
+Last updated Dec 7, 2026
 
 [Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)

@@ -11,7 +11,7 @@ description: "Ken Johnson's LCA interview case study: an AI-native Slack concept
 
 What if Slack could take a conversation, figure out what needs to happen next, and get it started?
 
-By Ken Johnson · Late Checkout Agency interview case study
+By Ken Johnson · Late Checkout Agency interview case study · Updated Sep 25, 2026
 
 ## Video walkthrough
 

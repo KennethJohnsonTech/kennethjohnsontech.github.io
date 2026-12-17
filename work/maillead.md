@@ -11,7 +11,7 @@ description: "Ken Johnson's MailLead case study: the build-versus-buy decision, 
 
 I led the strategic and technical evaluation of a cold-email acquisition, then helped turn it into the outbound layer of our product portfolio.
 
-By Ken Johnson
+By Ken Johnson · Updated Sep 25, 2026
 
 ## Bet
 

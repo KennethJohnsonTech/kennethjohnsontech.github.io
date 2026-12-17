@@ -631,6 +631,12 @@ html:not(.js) .desktop .win:not(.win-terminal):target {
   filter: invert(1) brightness(0.25);
 }
 
+.notepad p.notepad-updated {
+  margin: 8px 0 0;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
 /* terminal.exe */
 .term {
   min-height: 300px;
@@ -1187,6 +1193,14 @@ html:not(.js) .desktop .win:not(.win-terminal):target {
   margin: 12px 0 0;
   color: var(--ink-3);
   font-size: 13px;
+}
+
+.index-intro {
+  max-width: 660px;
+  margin: 14px 0 0;
+  color: var(--ink-2);
+  font-size: 17px;
+  line-height: 1.55;
 }
 
 .case-stack {

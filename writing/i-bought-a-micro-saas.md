@@ -11,7 +11,7 @@ ESSAY · BUILD VS. BUY · SEPT 2026
 
 AI made code cheap. It didn't make customers, working infrastructure, or time cheap.
 
-By Ken Johnson
+By Ken Johnson · Published Sep 24, 2026 · Updated Sep 25, 2026
 
 Anyone can build anything now. I know because I do it. Earlier this year I built LeadQuest, a production SaaS product, by myself with Claude Code. No engineers.
 

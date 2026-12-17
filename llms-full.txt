@@ -12,6 +12,8 @@ Contact: LinkedIn is the best way to reach Ken: https://www.linkedin.com/in/kenn
 
 <!-- Source: https://kennethjohnsontech.github.io/ -->
 
+![Pixel-art portrait of Ken](https://kennethjohnsontech.github.io/images/avatar.svg)
+
 # Hi, I'm Ken.
 
 Senior PM who makes product bets that pay off
@@ -90,6 +92,8 @@ I've been building LeadQuest entirely solo with AI coding agents. Before that: 0
 
 I work with startups and founders on product management, product strategy, and solving problems with software or AI. I'm open to product management roles and select fractional and advisory work.
 
+Last updated Dec 7, 2026
+
 [Contact Ken on LinkedIn ↗](https://www.linkedin.com/in/kennethdjohnson/)
 
 ---
@@ -102,7 +106,7 @@ I work with startups and founders on product management, product strategy, and s
 
 I led the strategic and technical evaluation of a cold-email acquisition, then helped turn it into the outbound layer of our product portfolio.
 
-By Ken Johnson
+By Ken Johnson · Updated Sep 25, 2026
 
 ## Bet
 
@@ -138,7 +142,7 @@ The original founders began accepting the shared roadmap and proposing features 
 
 I hired the engineer, sourced the data, expanded the design, and owned delivery of a searchable, exportable lead database.
 
-By Ken Johnson
+By Ken Johnson · Updated Sep 25, 2026
 
 ![LazyLeadz's public search interface, with Search, Local Search, and Chrome Extension modes.](https://kennethjohnsontech.github.io/images/work/lazyleadz-search-2026-09-20.png)
 
@@ -178,7 +182,7 @@ A separate Bubble data snapshot taken on June 25, 2026 contains 16,407 search re
 
 I designed and built LeadQuest with Claude Code and Codex, taking responsibility for the product, implementation, and validation without a separate engineer.
 
-By Ken Johnson
+By Ken Johnson · Updated Sep 25, 2026
 
 ## Bet
 
@@ -214,7 +218,7 @@ The search incident also made the limit clear: a better answer on one example is
 
 What if Slack could take a conversation, figure out what needs to happen next, and get it started?
 
-By Ken Johnson · Late Checkout Agency interview case study
+By Ken Johnson · Late Checkout Agency interview case study · Updated Sep 25, 2026
 
 ## Video walkthrough
 
@@ -352,7 +356,7 @@ ESSAY · BUILD VS. BUY · SEPT 2026
 
 AI made code cheap. It didn't make customers, working infrastructure, or time cheap.
 
-By Ken Johnson
+By Ken Johnson · Published Sep 24, 2026 · Updated Sep 25, 2026
 
 Anyone can build anything now. I know because I do it. Earlier this year I built LeadQuest, a production SaaS product, by myself with Claude Code. No engineers.
 
@@ -436,7 +440,7 @@ ESSAY · AI BUILD · OCT 2026
 
 6 systems, 5 product decisions, and the morning it failed without telling anyone
 
-By Ken Johnson
+By Ken Johnson · Published Oct 14, 2026
 
 ![Cover art for How to (almost) fully automate a B2B newsletter, with sample cards for a founder story, a list of daily leads, and a draft ready by 7:00 for a person to send.](https://kennethjohnsontech.github.io/images/writing/ai-newsletter/cover.jpg)
 

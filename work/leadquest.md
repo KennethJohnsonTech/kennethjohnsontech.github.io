@@ -11,7 +11,7 @@ description: "Ken Johnson's LeadQuest case study: building a GTM product workflo
 
 I designed and built LeadQuest with Claude Code and Codex, taking responsibility for the product, implementation, and validation without a separate engineer.
 
-By Ken Johnson
+By Ken Johnson · Updated Sep 25, 2026
 
 ## Bet
 

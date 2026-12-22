@@ -8,7 +8,9 @@ Live site: [kennethjohnsontech.github.io](https://kennethjohnsontech.github.io/)
 
 - `index.html` - home page: a pixel "ken-os" desktop with draggable icons and windows
 - `desktop.js` - window manager, pixel icons, start menu and terminal for the home page (every icon is also a plain link, so pages work without it)
-- `images/wallpaper.svg` - the meadow wallpaper used on every page
+- `scene.js` - the 3D version of the desktop: meadow, clouds and icon models drawn behind the real links and windows. If 3D can't run, the flat desktop shows instead
+- `vendor/three.min.js` - the parts of Three.js r188 that `scene.js` uses, bundled with esbuild. Using another Three.js class in `scene.js` means rebuilding this file with it included
+- `images/wallpaper.svg` - the meadow wallpaper used on every page, and the home page's fallback when 3D is off
 - `work.html` - selected work index
 - `work/` - project detail pages
 - `writing.html` - writing index
